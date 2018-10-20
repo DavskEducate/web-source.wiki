@@ -23,3 +23,8 @@
 
     https://svgsilh.com/svg/1600506.svg
 ![Ribbon](https://svgsilh.com/svg/1600506.svg)
+
+### Leaf
+
+    https://upload.wikimedia.org/wikipedia/commons/4/44/Cannabis_leaf_2.svg
+![leaf](https://upload.wikimedia.org/wikipedia/commons/4/44/Cannabis_leaf_2.svg)
