@@ -13,7 +13,11 @@ Logo Image URL - Choose an image with a maximum size of 190 pixels wide by 60 pi
 ### Header Image URL
  - Please specify an image that is a maximum size of 750 pixels wide by 90 pixels high. Larger images will be cut to this size. The image you choose will appear at the top left of the payment page.
 
-####
+#### Header Background Color - Please enter the background color for the header 
+
+#### Header Border Color - Please enter the border color for the header
+
+Payment Flow Background Color - Please enter the background color for the payment pages
 
 ### Links
     https://Huny-B.CBD-Oil.App/shopping/cancel/
