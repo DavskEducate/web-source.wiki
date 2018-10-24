@@ -4,6 +4,17 @@
 
 ![Pay with PayPal, PayPal Credit or any major credit card](https://www.paypalobjects.com/webstatic/en_US/i/buttons/cc-badges-ppppcmcvdam.png)
 
+### Logo Image URL
+Logo Image URL - Choose an image with a maximum size of 190 pixels wide by 60 pixels high. The image will appear at the top of the order summary.
+
+#### Cart Area Gradient Color
+ - Please enter the cart area color that will appear as a gradient using hex
+
+### Header Image URL
+ - Please specify an image that is a maximum size of 750 pixels wide by 90 pixels high. Larger images will be cut to this size. The image you choose will appear at the top left of the payment page.
+
+####
+
 ### Links
     https://Huny-B.CBD-Oil.App/shopping/cancel/
 
