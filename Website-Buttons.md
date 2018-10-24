@@ -4,6 +4,13 @@
 
 ![Pay with PayPal, PayPal Credit or any major credit card](https://www.paypalobjects.com/webstatic/en_US/i/buttons/cc-badges-ppppcmcvdam.png)
 
+### Links
+    https://Huny-B.CBD-Oil.App/shopping/cancel/
+
+    https://Huny-B.CBD-Oil.App/shopping/success/
+
+    https://Huny-B.CBD-Oil.App/shopping/soldout/
+
 ### Add to Cart 01
 ``` html5
 <form target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post">
